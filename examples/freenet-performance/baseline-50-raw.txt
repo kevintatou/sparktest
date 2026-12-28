@@ -1,0 +1,1116 @@
+  2026-12-28T21:53:43.398177Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CrxNd8GGonKsmAYXs7o3Bt1Qc7BBtHK7ZZuY6aLKWEMa: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:43.663041Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:43.760553Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:43.792617Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5Tu1xtkZ3b9iiqr2xgMQgTuQknw8wa6pHYGw2dVhhsiE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:44.017359Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:59190
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:44.037576Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8G4DddXpUUDz286sJN5N2RnY7WaMVKfYXGzAqSA1scZM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:44.166458Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CrxNd8GGonKsmAYXs7o3Bt1Qc7BBtHK7ZZuY6aLKWEMa: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:44.217453Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:44.274836Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:44.468013Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Fr9vi3GSKWFsD5UdGYAbQbD5KGKdBfndG2KDF6zqyCnt: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:44.963537Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:45.020314Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:45.277448Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract JA5dLHMZkuycB3DGH4PRiuDsPt21R2SbLr9Vsj3rj2dZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:45.469464Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:45.747854Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:45.802722Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5Tu1xtkZ3b9iiqr2xgMQgTuQknw8wa6pHYGw2dVhhsiE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:45.825839Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CrxNd8GGonKsmAYXs7o3Bt1Qc7BBtHK7ZZuY6aLKWEMa: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.032818Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 53x3RMc4Cjp3N3ygUkBV4NxczV1QFz1RbuRocpE6R3Wb: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.304147Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.623301Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.658609Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.670435Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract JA5dLHMZkuycB3DGH4PRiuDsPt21R2SbLr9Vsj3rj2dZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.677758Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8G4DddXpUUDz286sJN5N2RnY7WaMVKfYXGzAqSA1scZM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.685425Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.731755Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4DZY463jQpuf1Ruw1absJ6cXbpdFedkcRk2WqfUUu2XP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.777916Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.840806Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract JA5dLHMZkuycB3DGH4PRiuDsPt21R2SbLr9Vsj3rj2dZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.869851Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:46.873671Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.891085Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 6B9UkCkbZ8N4dmyaNfeZeHsuu48bXJKaXUHHiFV2HxzS: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:46.906268Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:57519
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:46.992017Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 53x3RMc4Cjp3N3ygUkBV4NxczV1QFz1RbuRocpE6R3Wb: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.019488Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:47.033840Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54295
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:47.043746Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FUbiwyG1oH9yuhgx2RRCjUe7QZYSAUUzLyzDepSJTTqT: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.055247Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.060973Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.135943Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:47.225433Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56204
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:47.314060Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.440376Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.478689Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.544203Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:47.545157Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2w2maVsZV4iSWBuBygKPr8QUuyrewDKG2YSBjw4nPJaX: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.557903Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract JA5dLHMZkuycB3DGH4PRiuDsPt21R2SbLr9Vsj3rj2dZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.562356Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DyqgBnk5oUWFgisZM9A9SNxHL63E46qEjiThKCnxAB2g: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.854105Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Qq2U9Ndh4wso63VRosNQ9xggBpeVBj1r7Kg4fTionge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:47.994801Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Fr9vi3GSKWFsD5UdGYAbQbD5KGKdBfndG2KDF6zqyCnt: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.001259Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4DZY463jQpuf1Ruw1absJ6cXbpdFedkcRk2WqfUUu2XP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.014243Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract E47T82RmkipNJrnWMijecoxMZtwZYdFqt9NpzAMX9dD8: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.088983Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.154234Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EbQphkMNWPVjyHmyxueLfPwntSC6EUgXB5e8F9eun6LN: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.209308Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5Tu1xtkZ3b9iiqr2xgMQgTuQknw8wa6pHYGw2dVhhsiE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.212469Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4DZY463jQpuf1Ruw1absJ6cXbpdFedkcRk2WqfUUu2XP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.276953Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5Tu1xtkZ3b9iiqr2xgMQgTuQknw8wa6pHYGw2dVhhsiE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.291455Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4DZY463jQpuf1Ruw1absJ6cXbpdFedkcRk2WqfUUu2XP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.310979Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract B8f653bMqvvMA2oH1myzvUcXxJnoeyhMVsrMAgxqmwpR: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.332280Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.517072Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DxH3hWYoJF8TJGqyq8zVwdDv6JoFhHsShB8VUjwH58y5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.546617Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5Tu1xtkZ3b9iiqr2xgMQgTuQknw8wa6pHYGw2dVhhsiE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.584996Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.600868Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8G4DddXpUUDz286sJN5N2RnY7WaMVKfYXGzAqSA1scZM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.646770Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:48.817065Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3yipg8btpNtK1Q3UuAkRftNJZS1YJrC3QSApNaXWkQrd: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.859774Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:48.943050Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract B8f653bMqvvMA2oH1myzvUcXxJnoeyhMVsrMAgxqmwpR: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.038060Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4DZY463jQpuf1Ruw1absJ6cXbpdFedkcRk2WqfUUu2XP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.158337Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Gpsbm9XttNk26GnmPJCumrQXzmC8JeZfuzV8TqPxwt2K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.355981Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.396703Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AwZZkdVj1UDgLnioudV6YNeS7Y8YMWwdEoPHZqv4PDay: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.421398Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract E47T82RmkipNJrnWMijecoxMZtwZYdFqt9NpzAMX9dD8: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.500545Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.672301Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3BYAk2LwcYWVhGgo7nKMiogJZVY1jumksYSxBR2yQANf: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.870549Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8G4DddXpUUDz286sJN5N2RnY7WaMVKfYXGzAqSA1scZM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.886755Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AwZZkdVj1UDgLnioudV6YNeS7Y8YMWwdEoPHZqv4PDay: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.897589Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract JA5dLHMZkuycB3DGH4PRiuDsPt21R2SbLr9Vsj3rj2dZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.902871Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Qq2U9Ndh4wso63VRosNQ9xggBpeVBj1r7Kg4fTionge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.908561Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GJXzFZQqLTLwwoGng5Xyaysmuz6NpiEcpMWEfn8DZ8pA: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:49.911123Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F6X6B7KjqzSrRTL9ftjCaP3AFbEtDmkv5KVfeovZNngE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:50.047878Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract B41DJ2ePzaMPanJbYJKsB7W75PMMHNK9aiTMD3chrnGj: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:50.093181Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:50.369323Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract P3Rzxceuuzk2qcH1KLJSWGCNz4DMBGa6bQaMG9yvURp: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:50.535047Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 6B9UkCkbZ8N4dmyaNfeZeHsuu48bXJKaXUHHiFV2HxzS: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:50.713773Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8wS1pRSJvVQ8Hu62gjyVEFYTVcfd3a6yjDNPFKX6FR6f: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:51.105480Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:51.416259Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DU2DAFHg2VuskA1xzi3Rw2TySuEMwtmGP18oHboFxCDZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:51.683411Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5Tu1xtkZ3b9iiqr2xgMQgTuQknw8wa6pHYGw2dVhhsiE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:51.769400Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ANzWG7kA81z5vbM8BDBqbUbmDLsehNX9xTFViC3eXYDM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:51.805634Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AcPn6h22G8EgujJTgC22C1BCVAmtC6UMSmsjpAv2f4xF: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:51.809993Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Gpsbm9XttNk26GnmPJCumrQXzmC8JeZfuzV8TqPxwt2K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:51.813892Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F9VG8XWeq1eLFqVATZrUK3deKa4cZD9iyE9TmKWXLT1U: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:51.842031Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CrxNd8GGonKsmAYXs7o3Bt1Qc7BBtHK7ZZuY6aLKWEMa: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:51.967903Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3SS9KaXGBNJQgq6cqyGbwL17ms5Br53UJJEqRFSwiU2S: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:52.137292Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CrxNd8GGonKsmAYXs7o3Bt1Qc7BBtHK7ZZuY6aLKWEMa: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:52.496415Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FUbiwyG1oH9yuhgx2RRCjUe7QZYSAUUzLyzDepSJTTqT: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:52.535997Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5j98DjoQCedM2ouEsmhQrU8YMfS5DFVkCHrQeDLArf4D: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:52.678544Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AKt93PUodc7GP9Dfq7rkh25GSscJMY5asu8dp22mhKqX: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:52.710907Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:52.731415Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5Tu1xtkZ3b9iiqr2xgMQgTuQknw8wa6pHYGw2dVhhsiE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:52.760188Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2w2maVsZV4iSWBuBygKPr8QUuyrewDKG2YSBjw4nPJaX: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.320713Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.333963Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4DZY463jQpuf1Ruw1absJ6cXbpdFedkcRk2WqfUUu2XP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.353374Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract JA5dLHMZkuycB3DGH4PRiuDsPt21R2SbLr9Vsj3rj2dZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.371494Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GjPY3uG2YCjufnqutFpfbj9ARx6jFzAa5Q47a1zsag3Q: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.446625Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F6X6B7KjqzSrRTL9ftjCaP3AFbEtDmkv5KVfeovZNngE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.490638Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F6X6B7KjqzSrRTL9ftjCaP3AFbEtDmkv5KVfeovZNngE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.509354Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.670043Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:57726
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:53.874583Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CrxNd8GGonKsmAYXs7o3Bt1Qc7BBtHK7ZZuY6aLKWEMa: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.894375Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract E47T82RmkipNJrnWMijecoxMZtwZYdFqt9NpzAMX9dD8: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.905385Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.968339Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:53.978450Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract C4vVbBTFgEzjEFFKw1bY9DVouFsGnbCRAroT9G828Ykm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:53.981320Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:54.117555Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F9VG8XWeq1eLFqVATZrUK3deKa4cZD9iyE9TmKWXLT1U: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:54.146929Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:54.185352Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BaWK55BhhQgQx19XKex5ddVN3Q7FEsA5y6j5cGNRzLKi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:54.202840Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EDbW5sPL5cDUVFVNByRrn1GduRAvvX1pBLQEHuUJoaw8: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:54.539862Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:54.557094Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract RRbYBoJmWAeZ2m3EnpRVNexHxF3PL2g75QXrfuZin81: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:54.564765Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:54.654168Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DYTuhCDyuk5X2iGK6fKCV5yskbNtqSULq7jQLfJsNYeW: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.015610Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.122945Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BaWK55BhhQgQx19XKex5ddVN3Q7FEsA5y6j5cGNRzLKi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.473910Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 7XEvXpDSXZuE3t8CjkgRvfr2CkSS6cSzLfPWs5GqWxbt: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.481902Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F9VG8XWeq1eLFqVATZrUK3deKa4cZD9iyE9TmKWXLT1U: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.490373Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:55.528783Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8BYTQzvX8ZU1qfpBsjuWvdzQjqcPVoS1h1mrikxvBJiK: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.562570Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.588565Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AKt93PUodc7GP9Dfq7rkh25GSscJMY5asu8dp22mhKqX: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.723445Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Gpsbm9XttNk26GnmPJCumrQXzmC8JeZfuzV8TqPxwt2K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.730983Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AwZZkdVj1UDgLnioudV6YNeS7Y8YMWwdEoPHZqv4PDay: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.735936Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract B8f653bMqvvMA2oH1myzvUcXxJnoeyhMVsrMAgxqmwpR: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.756033Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract vUgyEXhHAcuvdxX45JdLN81RsiTZxQDLhk4shvemg1E: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.947596Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract B8f653bMqvvMA2oH1myzvUcXxJnoeyhMVsrMAgxqmwpR: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:55.964594Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract RLE8JWvn1kz1wKe7jaKx8ELPMQFrGs6gdTbJNqfTQ2t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:56.121832Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract JCTPYmDUsvDUsbzTgRSvY4rqeTXPQsqjj4xpAx17Aebi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:56.271860Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3BSrSntBkQJFQM5HC9QQQj4gisTWu1arGqzL3e7sbHTS: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:56.383323Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52182
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:56.388334Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52182
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:56.495280Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8G4DddXpUUDz286sJN5N2RnY7WaMVKfYXGzAqSA1scZM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:56.596705Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 53x3RMc4Cjp3N3ygUkBV4NxczV1QFz1RbuRocpE6R3Wb: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:56.761149Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4mu9BVfcatfuJanMD8YzHTGBf3YPx9dLBoPYvAhFrQTz: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:56.884591Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8wS1pRSJvVQ8Hu62gjyVEFYTVcfd3a6yjDNPFKX6FR6f: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:56.899153Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract G7kLytzYpJrqBWAYgJbEpzWWoJMSWBtdxK9z5BytJngV: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.204249Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:57.205299Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:57.229957Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8BYTQzvX8ZU1qfpBsjuWvdzQjqcPVoS1h1mrikxvBJiK: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.294821Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Gpsbm9XttNk26GnmPJCumrQXzmC8JeZfuzV8TqPxwt2K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.366711Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:55556
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:57.372425Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4DZY463jQpuf1Ruw1absJ6cXbpdFedkcRk2WqfUUu2XP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.435460Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 53QAtqvQ1nma6zHsNFxj14mmdyBb11M93Vp7YQ89H1bk: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.571548Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DYTuhCDyuk5X2iGK6fKCV5yskbNtqSULq7jQLfJsNYeW: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.691241Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DFCxoqkKpZ56BwoHYCP4zg6NJXPfYtXfP3LKSaWD5weD: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.896992Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract C4vVbBTFgEzjEFFKw1bY9DVouFsGnbCRAroT9G828Ykm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.973026Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3aKNdUBDZuV6p7wVuVPgGe3pZ6rDBM1Cj9fPzWa2rccQ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.986302Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DHpFzDbRXHR5G24ANGwa55o4AupPimMiDTekLi13Meo: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:57.993358Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract JA5dLHMZkuycB3DGH4PRiuDsPt21R2SbLr9Vsj3rj2dZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:58.453409Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:57726
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:58.590460Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3yipg8btpNtK1Q3UuAkRftNJZS1YJrC3QSApNaXWkQrd: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:58.702004Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DYTuhCDyuk5X2iGK6fKCV5yskbNtqSULq7jQLfJsNYeW: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:58.752386Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract G7kLytzYpJrqBWAYgJbEpzWWoJMSWBtdxK9z5BytJngV: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:58.766491Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:58.778541Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 9GE2iTD4vKuD1FMMd88UPSstVLkfDzodBm5JbHZ4RQ6k: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:58.778699Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:58.840067Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 7xFPr3ZK7ThUMeNe5DmZ313TknAUpNDa9ANR92U1wfQE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:58.917434Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:58.925883Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:59.180775Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:57519
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:59.489126Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DU2DAFHg2VuskA1xzi3Rw2TySuEMwtmGP18oHboFxCDZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:59.507837Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract JA5dLHMZkuycB3DGH4PRiuDsPt21R2SbLr9Vsj3rj2dZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:59.528144Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EbWpgqxetJR8sCTPQz6uzn18xisatE4rrp6nmweHAKrY: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:59.535300Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract G8ygUpXXC142mpJke6AJERYjyVt7ZJhBHBuXRGSdKGz1: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:59.578739Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Qq2U9Ndh4wso63VRosNQ9xggBpeVBj1r7Kg4fTionge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:59.650925Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract HS9LcBVMwMVp3UFcFiFwe2sacHfaPL6howhW558EBF5F: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:59.927446Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:51877
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:53:59.953282Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Gob4JJwGHcCUhDZNj2t2XvUkLKfN3Hv7Svd1T7QVKLy4: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:59.985805Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EbWpgqxetJR8sCTPQz6uzn18xisatE4rrp6nmweHAKrY: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:53:59.988360Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53731
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:00.533499Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 46fTHyyKYU5vJFKSySfM5R7oQ526iMbsxVXSyAs9A5Hi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:00.849467Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract B8f653bMqvvMA2oH1myzvUcXxJnoeyhMVsrMAgxqmwpR: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:01.067699Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58265
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:01.339698Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2w2maVsZV4iSWBuBygKPr8QUuyrewDKG2YSBjw4nPJaX: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:01.360345Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 47wWy3oPWct87zWST6P4pKmbCcsieUkknfzYUnZACaHL: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:01.376714Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AwZZkdVj1UDgLnioudV6YNeS7Y8YMWwdEoPHZqv4PDay: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:01.450980Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:01.515274Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52182
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:01.750996Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AwZZkdVj1UDgLnioudV6YNeS7Y8YMWwdEoPHZqv4PDay: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:01.838166Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54273
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:02.073997Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4WmfuQMoPRncNcaBkRQTScsAfJaNJVpfQhdGHPraLMju: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.199831Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract RRbYBoJmWAeZ2m3EnpRVNexHxF3PL2g75QXrfuZin81: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.294155Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 214UvRyyn82kwWtbtcUQH5MyN9VD53vVQz6MswQwPi6K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.337383Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BDscE1ecaahwEc7Sc4rVojCGQiuPs1bfaTNPqABAxsz3: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.574755Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8G4DddXpUUDz286sJN5N2RnY7WaMVKfYXGzAqSA1scZM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.642788Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:55556
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:02.704492Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:55556
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:02.740996Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GjJqsPYxsxg83aESCgGy77BRZHVybK6gnLv39iaqpXu2: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.816409Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract RRbYBoJmWAeZ2m3EnpRVNexHxF3PL2g75QXrfuZin81: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.821922Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52293
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:02.831460Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BDscE1ecaahwEc7Sc4rVojCGQiuPs1bfaTNPqABAxsz3: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.851774Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BaWK55BhhQgQx19XKex5ddVN3Q7FEsA5y6j5cGNRzLKi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.890916Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2f2HwHxr1Sb4MoSXvHMHEYckdcwwXAh1XVsqZtQH5ggZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.934151Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3SS9KaXGBNJQgq6cqyGbwL17ms5Br53UJJEqRFSwiU2S: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.949377Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract B41DJ2ePzaMPanJbYJKsB7W75PMMHNK9aiTMD3chrnGj: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:02.990200Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract G1F1XsgTkcn5u6ZSoKXy2gdpPUPrD7ZGDMbASijPUimC: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:03.255262Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4kBvpRT3JsHD2jUnrbtcqmT9AFZ3PzAG1Z7hBJTgdL6y: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:03.330269Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58265
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:03.393557Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 46fTHyyKYU5vJFKSySfM5R7oQ526iMbsxVXSyAs9A5Hi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:03.440183Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:57726
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:03.461705Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ANzWG7kA81z5vbM8BDBqbUbmDLsehNX9xTFViC3eXYDM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:03.658687Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F6X6B7KjqzSrRTL9ftjCaP3AFbEtDmkv5KVfeovZNngE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:03.803996Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:03.897955Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58792
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:03.949786Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5cpJs6JdYV2WjFgomCnjWcboSzpEEgkNoJLiZHJXw5Ew: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:04.007445Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 46fTHyyKYU5vJFKSySfM5R7oQ526iMbsxVXSyAs9A5Hi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:04.243629Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DFCxoqkKpZ56BwoHYCP4zg6NJXPfYtXfP3LKSaWD5weD: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:04.301478Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AcPn6h22G8EgujJTgC22C1BCVAmtC6UMSmsjpAv2f4xF: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:04.343648Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CRQJy84WJbsinhzZk73ztS2pWQBLbLJpEHzUoaYDjTF7: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:04.384145Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:59190
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:04.872536Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 46fTHyyKYU5vJFKSySfM5R7oQ526iMbsxVXSyAs9A5Hi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:05.033888Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Gpsbm9XttNk26GnmPJCumrQXzmC8JeZfuzV8TqPxwt2K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:05.099752Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EbWpgqxetJR8sCTPQz6uzn18xisatE4rrp6nmweHAKrY: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:05.214315Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:50324
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:05.308739Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract qw58ew2TGoHGavMsxxf7wyscxzqhSjsEnqQLWRn8uxn: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:05.352858Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53731
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:05.424594Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53731
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:05.523634Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract HZMauARJ9HaKx7WVWUAxf6JV7n98uyXSYoPJairsuGcc: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:05.524871Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:50324
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:05.547382Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56996
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:05.550767Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AQxAA4Yxe8MRRf2uJU6657RF6hdpdZ6RsWaMHjF91Fna: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:05.575847Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4ky5d4sgCPzAoURNkHySDXaKfygCvgs2QeSY6hpnGMLZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:05.585552Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58265
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:05.586015Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:05.604211Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4DZY463jQpuf1Ruw1absJ6cXbpdFedkcRk2WqfUUu2XP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:05.623599Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56717
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:06.021278Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2w2maVsZV4iSWBuBygKPr8QUuyrewDKG2YSBjw4nPJaX: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:06.340246Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58265
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:06.793894Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract B8ue1nRnWUvaQsGTxbMFXU79ikc1SuJdSUrsHehrB6bL: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:06.830042Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52182
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:07.028769Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54273
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:07.150410Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Vfx74w7RE5kRP6fuG6eu5prqBnfovq5hHmfNvwKrAS5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.319947Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract RRbYBoJmWAeZ2m3EnpRVNexHxF3PL2g75QXrfuZin81: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.368839Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8BYTQzvX8ZU1qfpBsjuWvdzQjqcPVoS1h1mrikxvBJiK: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.388736Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:07.457437Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53621
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:07.465001Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 9Ew1CEjYfzLRTzv3PqAGQLKLk3pJNG2YDezqrtxJxg6j: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.473186Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54395
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:07.476769Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53621
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:07.489742Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:55556
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:07.490177Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 57GCfuAFR43FdrnHimnBRwA5Z3ynx7ybfaM3mZeNrC52: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.495482Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 7xQGykXf7Uw12B4CZPxCtLZ6GUDBFkKtkLwRFBKimLK9: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.539967Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4DZY463jQpuf1Ruw1absJ6cXbpdFedkcRk2WqfUUu2XP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.550478Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53731
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:07.667011Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Azci1QW2TgSQeuHNUGQQFn8jLK31q4Djh1BWiRPsWJg2: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.755138Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GZGBQYK2zeon2iajALrBE4x7ucEqSUN1WsQcs491iauy: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.783587Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F6X6B7KjqzSrRTL9ftjCaP3AFbEtDmkv5KVfeovZNngE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:07.999627Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 46fTHyyKYU5vJFKSySfM5R7oQ526iMbsxVXSyAs9A5Hi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:08.011061Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8wS1pRSJvVQ8Hu62gjyVEFYTVcfd3a6yjDNPFKX6FR6f: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:08.105674Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8MAKHMouEbCvYUy3suMo4zKWUfpvvnF6DqSx85igsyn1: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:08.254354Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 214UvRyyn82kwWtbtcUQH5MyN9VD53vVQz6MswQwPi6K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:08.405052Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5bgVbp7mwaLxb4tEKH5QgAukTz6QynYLeqq52EyCDmKJ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:08.681057Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:08.803058Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8G4DddXpUUDz286sJN5N2RnY7WaMVKfYXGzAqSA1scZM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.060538Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:57519
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:09.069438Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BDscE1ecaahwEc7Sc4rVojCGQiuPs1bfaTNPqABAxsz3: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.123576Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 9aQtywVkcfrnRuZ5hbhvhXBiRmZiDXNSTU1Dyae2fnPi: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.380596Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BR2M7YE7tLSRACBZMWonYSXGzAXsDccJFYN64k5NSGwL: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.396386Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract HXHrMNGVe8Puz6CmArg7GW8qGFFyh9KAwe3rivd4jzxq: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.421665Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8s7efxaJSRoyJAbXhdshKzVCFDdn4JddZqvRLWRv3m7k: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.539111Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Gob4JJwGHcCUhDZNj2t2XvUkLKfN3Hv7Svd1T7QVKLy4: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.550202Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 7VKxBkBBT5VGZAASqKtEyP1HxFWDhLtLXSUwiega4TpB: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.568947Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4Yf9d34A9spxwruEWxgcJeBprEvd1scWbP4Mp2LLokak: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.580982Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3yipg8btpNtK1Q3UuAkRftNJZS1YJrC3QSApNaXWkQrd: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.603794Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FYQC2w6DBCAZUbYc9H33n7vARi3Qmeo4v5tEYg9TATEm: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.639717Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2v47WCKes1aDMjftUf9Bbpyw33yS53eiungeDZ8suWek: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.648433Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.687723Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58853
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:09.728379Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract HXHrMNGVe8Puz6CmArg7GW8qGFFyh9KAwe3rivd4jzxq: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:09.758407Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:51507
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:10.427007Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4S6AXYy3bJ8TNj2G4cgHHwoucb2ZwRjZgDFRjz1a5kuM: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:10.488155Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52182
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:10.601839Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 436SLPgTqyU4GN1nT9nuFUF3WLTtmHG1aKPwktwmPirY: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:10.624616Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 7xQGykXf7Uw12B4CZPxCtLZ6GUDBFkKtkLwRFBKimLK9: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:10.634977Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3FvfMhBwBMVu5qXWPmGB7WUTXrd7s1ER6rRxcXDrPc2E: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:10.646178Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 9REW8mQS7QjHu2WF4pAfudxiZA3r2DMzHFMEnGXcdDCC: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:10.660470Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 54f7HbCzrDsAaQT4FkAoCUypeg3UfXmRtynm1DyKpzgB: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:11.122574Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BZYMJMaGVVvpuiViSy6288Npx61B4cwYStjWChSkPwHZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:11.136350Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DYTuhCDyuk5X2iGK6fKCV5yskbNtqSULq7jQLfJsNYeW: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:11.363022Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 99DNhHD37yY2YYezDVJJH6xU9LDmAyvLUiZ4LVn2Mghv: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:11.498651Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52293
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:11.741004Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2oXyDjxaipRNzxz7TLZTFUhyTpshCoXidS8YJgCR7UZN: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:11.979258Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EEFyhPwgWjDk3K19ubYUfTGdppekeD5E5wsUPiJjZk4D: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.025943Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3LNbytsCXRbHjs7uWpAkZQAKP6N3dACzbnjsPmUQ73jW: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.037978Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4L3aYbJ4qVjUSo1SM34XR1PuFLBJXiBC1Wd4ey6j924v: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.106448Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 6DZmz4Fpb6bqKF4ywJakx4ucM2Bh3M7fHBtjBYzfqjSg: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.151860Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:12.213460Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2rryBZhJFAg6m6cVn2DYk4pXdFp6SEt54kahyWBd6E7A: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.234470Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 9druz3Bz4HKxZgmzPdw85td9y1wuB3XfkH3D6LFK1iym: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.509723Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DFCxoqkKpZ56BwoHYCP4zg6NJXPfYtXfP3LKSaWD5weD: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.516800Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 6LTLFQxgPw4a3eFPL4C95Z1uJZejK1aFxovMJqnmxZg4: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.607650Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EEFyhPwgWjDk3K19ubYUfTGdppekeD5E5wsUPiJjZk4D: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.608117Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52293
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:12.643444Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8MAKHMouEbCvYUy3suMo4zKWUfpvvnF6DqSx85igsyn1: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.724872Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract RLE8JWvn1kz1wKe7jaKx8ELPMQFrGs6gdTbJNqfTQ2t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.967974Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5bgVbp7mwaLxb4tEKH5QgAukTz6QynYLeqq52EyCDmKJ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:12.974831Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8KMC2bYG4ucicWmVPanuGzxgtqnQD2MEhXH6gACwML3w: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:13.314326Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58265
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:13.411861Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:13.506427Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract AMfN5DX8Bhxkv6Efu6RQEgGnJ7FeWX8vLKJsCpm6R2io: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:13.546105Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5vQ27KeSpnkcVVgi2miPaGZyHJzD1fUZDfDGhzU1JQ29: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:13.681201Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 57GCfuAFR43FdrnHimnBRwA5Z3ynx7ybfaM3mZeNrC52: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:13.736154Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54273
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:13.745988Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 3yipg8btpNtK1Q3UuAkRftNJZS1YJrC3QSApNaXWkQrd: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:13.788119Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52182
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:13.810433Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DFCxoqkKpZ56BwoHYCP4zg6NJXPfYtXfP3LKSaWD5weD: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:13.912037Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54395
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:14.389150Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EfQU8Gdi3yJDZuW3qx3imKe3evMaijyUDz5Lx1pxRbKu: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:14.404661Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CFziuDAWxjMrzoniwR1tTjZbEmaEMcbVr1ZvQWiRvCZN: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:14.415693Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CrEue1pMBXUm9pBMvYnSU5Kqf6wPGqduBbjZA2PXQmoX: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:14.456687Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:57726
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:14.521872Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 214UvRyyn82kwWtbtcUQH5MyN9VD53vVQz6MswQwPi6K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:14.840145Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54273
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:14.848437Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8BYTQzvX8ZU1qfpBsjuWvdzQjqcPVoS1h1mrikxvBJiK: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:14.986634Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract DFCxoqkKpZ56BwoHYCP4zg6NJXPfYtXfP3LKSaWD5weD: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:15.322083Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54395
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:15.381536Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract Gpsbm9XttNk26GnmPJCumrQXzmC8JeZfuzV8TqPxwt2K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:15.517316Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BDscE1ecaahwEc7Sc4rVojCGQiuPs1bfaTNPqABAxsz3: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:15.517669Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53731
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:15.649840Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58853
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:15.746965Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract E47T82RmkipNJrnWMijecoxMZtwZYdFqt9NpzAMX9dD8: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:15.878437Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CEdUbp3Aw9udQWXnsiLZgujvmTXnYKbRFtPZbz5SWgVZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:15.898563Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract G7kLytzYpJrqBWAYgJbEpzWWoJMSWBtdxK9z5BytJngV: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:15.910456Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58687
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:16.170379Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F6X6B7KjqzSrRTL9ftjCaP3AFbEtDmkv5KVfeovZNngE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:16.193650Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 4ky5d4sgCPzAoURNkHySDXaKfygCvgs2QeSY6hpnGMLZ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:16.344023Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52182
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:16.448316Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 214UvRyyn82kwWtbtcUQH5MyN9VD53vVQz6MswQwPi6K: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:17.196677Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract coZSecZPbRVrv1adiJwejTLDRhwB42SVArQxw1WLwQe: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:17.317689Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GJphDdfd6UB69j9b5JUy3m5X8FALr7JhUv6pxrBCdHZG: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:18.243210Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract HNzKuLRUVeTy1ZTQWYNphfszrDbxn9yE1F2U9xiTCCyQ: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:18.338915Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54167
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:18.697509Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract F6X6B7KjqzSrRTL9ftjCaP3AFbEtDmkv5KVfeovZNngE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:19.204190Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EgeKFwf9bae1dzh3EiwG4KRCYHv1QjtFGnqyozHqAxTs: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:19.479524Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 7xQGykXf7Uw12B4CZPxCtLZ6GUDBFkKtkLwRFBKimLK9: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:19.675202Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54395
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:19.681039Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract BiR4aWhGT5AhPMJ6hB2Yh2MFmtjDgtwN8XN2HgtF4jkL: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:19.787131Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:52293
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:19.805716Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FUbiwyG1oH9yuhgx2RRCjUe7QZYSAUUzLyzDepSJTTqT: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:19.968403Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 9GE2iTD4vKuD1FMMd88UPSstVLkfDzodBm5JbHZ4RQ6k: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:20.217475Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract EzQYWjhR35bFB8KgxxSWhBrzS3j5TPLWJ4Xn5YfxgJDV: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:20.319891Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 6cKdus2rnU7bbrSnU7rPcCVnwYYHeLgMZf54T9amH3bG: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:20.694788Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5Tu1xtkZ3b9iiqr2xgMQgTuQknw8wa6pHYGw2dVhhsiE: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:21.233433Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 5ftm67BQKCsHTPomfQmZxR9kUyXEzRnZSHTkdAjozkb6: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:21.634974Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ArGaKhyVtwtQU2csAuiJaLxUM5SVtScjhxpSHJEBwtQa: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:21.664672Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53731
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:21.930087Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:51507
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:21.996940Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:51507
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:22.324492Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58687
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:22.677209Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract FUpr7E3PMrhr5TU92MC31A1tWui47ozyaNdrAkdbQRy6: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:22.801681Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:51858
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:23.178730Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract G8ygUpXXC142mpJke6AJERYjyVt7ZJhBHBuXRGSdKGz1: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:23.508281Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:23.550653Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 8Sr1ABtpKDpT7PTDiCVetiG3k3Fxi2fXBtTiQYvdD4tL: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:24.234484Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:24.239132Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54395
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:25.060868Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:54395
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:25.286089Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 27QsemJxZJpQztC49nRZurW7USQB3ohnxDJNbUJj5baH: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:25.537484Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:51507
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:26.133210Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:51858
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:54:26.281634Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:26.321562Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 9XsioNQBpLq5GmuvKduqz7fsrE93M9LPDTy1JLhKsXzP: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+
+  2026-12-28T21:54:26.740390Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
