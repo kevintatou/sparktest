@@ -1,0 +1,460 @@
+
+===== diagnostic-20-gate-0 =====
+  2026-12-28T21:55:34.288514Z  INFO freenet::node::testing_impl: Building 2 gateways
+    at crates/core/src/node/testing_impl.rs:4335
+
+  2026-12-28T21:55:34.289583Z  INFO freenet::node::testing_impl: Building 18 regular nodes
+    at crates/core/src/node/testing_impl.rs:4476
+
+  2026-12-28T21:55:34.297481Z  INFO fdev::testing: Enabling fault injection: loss=None, latency=Some((10, 50))
+    at crates/fdev/src/testing.rs:316
+
+  2026-12-28T21:55:34.992020Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-20-gateway-0
+
+  2026-12-28T21:55:35.024937Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-20-gateway-0
+
+  2026-12-28T21:55:35.031278Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-9
+
+  2026-12-28T21:55:35.034344Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-2
+
+  2026-12-28T21:55:35.360037Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract zSDQ2yDj3A8Vpwg5eSfwyfXFwarjgdKHumMzyv2FUPk: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-17
+
+  2026-12-28T21:55:35.393178Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-4
+
+  2026-12-28T21:55:35.520581Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-18
+
+  2026-12-28T21:55:35.602820Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 53x3RMc4Cjp3N3ygUkBV4NxczV1QFz1RbuRocpE6R3Wb: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-16
+
+  2026-12-28T21:55:35.679567Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-8
+
+  2026-12-28T21:55:35.746105Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 7ydw8JNcoSmQfBzrqrap2B13AamFgycFpCjzMyt9jUuU: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-20-gateway-1
+
+  2026-12-28T21:55:35.758897Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-18
+
+  2026-12-28T21:55:35.823881Z  INFO freenet::node::testing_impl: Convergence achieved during propagation, converged: 7, round: 0
+    at crates/core/src/node/testing_impl.rs:7886
+
+  2026-12-28T21:55:35.837033Z  INFO freenet::node::testing_impl: Direct simulation completed successfully
+    at crates/core/src/node/testing_impl.rs:7951
+
+  2026-12-28T21:55:35.856562Z  INFO freenet::node::testing_impl: Simulation fault injection totals, network: diagnostic-20, counters_since: "the last injector install (with_fault_injection or clear_fault_injection), which reset them", injector_installs: 2, datagrams_seen: 26153, dropped_crash: 0, dropped_partition: 0, dropped_loss: 0, dropped_quic_datagram: 0, dropped_node_loss: 0, delayed_by_latency: 26153, mean_latency_ms: 29
+    at crates/core/src/node/testing_impl.rs:8341
+
+
+===== diagnostic-20-gate-1 =====
+  2026-12-28T21:55:35.867155Z  INFO freenet::node::testing_impl: Building 2 gateways
+    at crates/core/src/node/testing_impl.rs:4335
+
+  2026-12-28T21:55:35.868943Z  INFO freenet::node::testing_impl: Building 18 regular nodes
+    at crates/core/src/node/testing_impl.rs:4476
+
+  2026-12-28T21:55:35.880984Z  INFO fdev::testing: Enabling fault injection: loss=None, latency=Some((10, 50))
+    at crates/fdev/src/testing.rs:316
+
+  2026-12-28T21:55:36.466325Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-20-gateway-0
+
+  2026-12-28T21:55:36.498571Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-20-gateway-0
+
+  2026-12-28T21:55:36.504862Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-9
+
+  2026-12-28T21:55:36.507561Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-2
+
+  2026-12-28T21:55:36.786668Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract zSDQ2yDj3A8Vpwg5eSfwyfXFwarjgdKHumMzyv2FUPk: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-17
+
+  2026-12-28T21:55:36.815390Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-4
+
+  2026-12-28T21:55:36.934115Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-18
+
+  2026-12-28T21:55:37.022150Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 53x3RMc4Cjp3N3ygUkBV4NxczV1QFz1RbuRocpE6R3Wb: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-16
+
+  2026-12-28T21:55:37.093542Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-8
+
+  2026-12-28T21:55:37.161193Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 7ydw8JNcoSmQfBzrqrap2B13AamFgycFpCjzMyt9jUuU: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-20-gateway-1
+
+  2026-12-28T21:55:37.172779Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-20-node-18
+
+  2026-12-28T21:55:37.235120Z  INFO freenet::node::testing_impl: Convergence achieved during propagation, converged: 7, round: 0
+    at crates/core/src/node/testing_impl.rs:7886
+
+  2026-12-28T21:55:37.247109Z  INFO freenet::node::testing_impl: Direct simulation completed successfully
+    at crates/core/src/node/testing_impl.rs:7951
+
+  2026-12-28T21:55:37.264130Z  INFO freenet::node::testing_impl: Simulation fault injection totals, network: diagnostic-20, counters_since: "the last injector install (with_fault_injection or clear_fault_injection), which reset them", injector_installs: 2, datagrams_seen: 26153, dropped_crash: 0, dropped_partition: 0, dropped_loss: 0, dropped_quic_datagram: 0, dropped_node_loss: 0, delayed_by_latency: 26153, mean_latency_ms: 29
+    at crates/core/src/node/testing_impl.rs:8341
+
+
+===== diagnostic-50-gate-0 =====
+  2026-12-28T21:55:37.274340Z  INFO freenet::node::testing_impl: Building 4 gateways
+    at crates/core/src/node/testing_impl.rs:4335
+
+  2026-12-28T21:55:37.276452Z  INFO freenet::node::testing_impl: Building 46 regular nodes
+    at crates/core/src/node/testing_impl.rs:4476
+
+  2026-12-28T21:55:37.293896Z  INFO fdev::testing: Enabling fault injection: loss=None, latency=Some((10, 50))
+    at crates/fdev/src/testing.rs:316
+
+  2026-12-28T21:55:38.156717Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CrxNd8GGonKsmAYXs7o3Bt1Qc7BBtHK7ZZuY6aLKWEMa: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-43
+
+  2026-12-28T21:55:38.411267Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-6
+
+  2026-12-28T21:55:38.542787Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-50-gateway-0
+
+  2026-12-28T21:55:39.107906Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-46
+
+  2026-12-28T21:55:40.177470Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-10
+
+  2026-12-28T21:55:40.773601Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-23
+
+  2026-12-28T21:55:41.157481Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-50-gateway-0
+
+  2026-12-28T21:55:41.232935Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:41.292735Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:41.346268Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:41.347147Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:41.390699Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:41.418166Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:50896
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:41.537407Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:41.586835Z  INFO freenet::node::testing_impl: Convergence achieved during propagation, converged: 8, round: 0
+    at crates/core/src/node/testing_impl.rs:7886
+
+  2026-12-28T21:55:41.652592Z  INFO freenet::node::testing_impl: Direct simulation completed successfully
+    at crates/core/src/node/testing_impl.rs:7951
+
+  2026-12-28T21:55:41.711365Z  INFO freenet::node::testing_impl: Simulation fault injection totals, network: diagnostic-50, counters_since: "the last injector install (with_fault_injection or clear_fault_injection), which reset them", injector_installs: 2, datagrams_seen: 67259, dropped_crash: 0, dropped_partition: 0, dropped_loss: 0, dropped_quic_datagram: 0, dropped_node_loss: 0, delayed_by_latency: 67259, mean_latency_ms: 29
+    at crates/core/src/node/testing_impl.rs:8341
+
+
+===== diagnostic-50-gate-1 =====
+  2026-12-28T21:55:41.727070Z  INFO freenet::node::testing_impl: Building 4 gateways
+    at crates/core/src/node/testing_impl.rs:4335
+
+  2026-12-28T21:55:41.729385Z  INFO freenet::node::testing_impl: Building 46 regular nodes
+    at crates/core/src/node/testing_impl.rs:4476
+
+  2026-12-28T21:55:41.749100Z  INFO fdev::testing: Enabling fault injection: loss=None, latency=Some((10, 50))
+    at crates/fdev/src/testing.rs:316
+
+  2026-12-28T21:55:42.662851Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract CrxNd8GGonKsmAYXs7o3Bt1Qc7BBtHK7ZZuY6aLKWEMa: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-43
+
+  2026-12-28T21:55:42.872653Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-6
+
+  2026-12-28T21:55:42.990981Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-50-gateway-0
+
+  2026-12-28T21:55:43.510486Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-46
+
+  2026-12-28T21:55:44.521378Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 56v4rcEa2CPxvVG6hZVABcSBUrSLzDuqanBynAPzTgF5: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-10
+
+  2026-12-28T21:55:45.013453Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-50-node-23
+
+  2026-12-28T21:55:45.451698Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-50-gateway-0
+
+  2026-12-28T21:55:45.543499Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:45.608918Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:45.683796Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:45.685013Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:45.750916Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56342
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:45.791065Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:50896
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:45.952290Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56306
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:46.014659Z  INFO freenet::node::testing_impl: Convergence achieved during propagation, converged: 8, round: 0
+    at crates/core/src/node/testing_impl.rs:7886
+
+  2026-12-28T21:55:46.072826Z  INFO freenet::node::testing_impl: Direct simulation completed successfully
+    at crates/core/src/node/testing_impl.rs:7951
+
+  2026-12-28T21:55:46.134063Z  INFO freenet::node::testing_impl: Simulation fault injection totals, network: diagnostic-50, counters_since: "the last injector install (with_fault_injection or clear_fault_injection), which reset them", injector_installs: 2, datagrams_seen: 67259, dropped_crash: 0, dropped_partition: 0, dropped_loss: 0, dropped_quic_datagram: 0, dropped_node_loss: 0, delayed_by_latency: 67259, mean_latency_ms: 29
+    at crates/core/src/node/testing_impl.rs:8341
+
+
+===== diagnostic-100-gate-0 =====
+  2026-12-28T21:55:46.154559Z  INFO freenet::node::testing_impl: Building 8 gateways
+    at crates/core/src/node/testing_impl.rs:4335
+
+  2026-12-28T21:55:46.158735Z  INFO freenet::node::testing_impl: Building 92 regular nodes
+    at crates/core/src/node/testing_impl.rs:4476
+
+  2026-12-28T21:55:46.188981Z  INFO fdev::testing: Enabling fault injection: loss=None, latency=Some((10, 50))
+    at crates/fdev/src/testing.rs:316
+
+  2026-12-28T21:55:48.671710Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-100-gateway-0
+
+  2026-12-28T21:55:49.394350Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-92
+
+  2026-12-28T21:55:50.932623Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:51444
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:51.902328Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 53x3RMc4Cjp3N3ygUkBV4NxczV1QFz1RbuRocpE6R3Wb: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-82
+
+  2026-12-28T21:55:51.944431Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-61
+
+  2026-12-28T21:55:51.991176Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-12
+
+  2026-12-28T21:55:52.938694Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-100-gateway-1
+
+  2026-12-28T21:55:53.059970Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53484
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:53.069105Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53484
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:53.257814Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-47
+
+  2026-12-28T21:55:53.270944Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53484
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:53.488937Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:53.491290Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56204
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:53.617497Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:59394
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:53.715995Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:55:54.136708Z  INFO freenet::node::testing_impl: Convergence achieved during propagation, converged: 7, round: 0
+    at crates/core/src/node/testing_impl.rs:7886
+
+  2026-12-28T21:55:54.276130Z  INFO freenet::node::testing_impl: Direct simulation completed successfully
+    at crates/core/src/node/testing_impl.rs:7951
+
+  2026-12-28T21:55:54.407890Z  INFO freenet::node::testing_impl: Simulation fault injection totals, network: diagnostic-100, counters_since: "the last injector install (with_fault_injection or clear_fault_injection), which reset them", injector_installs: 2, datagrams_seen: 116133, dropped_crash: 0, dropped_partition: 0, dropped_loss: 0, dropped_quic_datagram: 0, dropped_node_loss: 0, delayed_by_latency: 116133, mean_latency_ms: 30
+    at crates/core/src/node/testing_impl.rs:8341
+
+
+===== diagnostic-100-gate-1 =====
+  2026-12-28T21:55:54.429059Z  INFO freenet::node::testing_impl: Building 8 gateways
+    at crates/core/src/node/testing_impl.rs:4335
+
+  2026-12-28T21:55:54.433650Z  INFO freenet::node::testing_impl: Building 92 regular nodes
+    at crates/core/src/node/testing_impl.rs:4476
+
+  2026-12-28T21:55:54.474146Z  INFO fdev::testing: Enabling fault injection: loss=None, latency=Some((10, 50))
+    at crates/fdev/src/testing.rs:316
+
+  2026-12-28T21:55:57.081793Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-100-gateway-0
+
+  2026-12-28T21:55:57.884912Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-92
+
+  2026-12-28T21:55:59.256401Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:51444
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:56:00.157153Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 53x3RMc4Cjp3N3ygUkBV4NxczV1QFz1RbuRocpE6R3Wb: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-82
+
+  2026-12-28T21:56:00.199001Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-61
+
+  2026-12-28T21:56:00.246713Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract 2r2n4RNh3hRbTsneQqnvCpAe7xEWMdxZbNKNq2uRoAia: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-12
+
+  2026-12-28T21:56:01.232339Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract GKmZTLg4Uwv7tXre2fu7TCBmqnQ6vh9nNJyYE4PWDn6t: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_gateway with label: diagnostic-100-gateway-1
+
+  2026-12-28T21:56:01.353804Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53484
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:56:01.362362Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53484
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:56:01.557403Z ERROR freenet::client_events: Operation error, client_id: 0, error: Node error: Cannot subscribe to contract ENGPVtHAzSmoHGUH2efA6FwZMduh9rvrtEQ29yuE1Nge: contract WASM/parameters not cached locally. PUT the contract or GET the contract before subscribing.
+    at crates/core/src/client_events.rs:665
+    in freenet::node::testing_impl::in_memory::client_event_handling
+    in freenet::node::testing_impl::direct_node with label: diagnostic-100-node-47
+
+  2026-12-28T21:56:01.570304Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:53484
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:56:01.782528Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:56:01.785028Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:56204
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:56:01.885778Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:59394
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:56:01.972821Z ERROR freenet::transport::connection_handler: Failed NAT traversal, error: failed while establishing connection, reason: max connection attempts reached, peer_addr: [::1]:58755
+    at crates/core/src/transport/connection_handler.rs:4467
+
+  2026-12-28T21:56:02.343933Z  INFO freenet::node::testing_impl: Convergence achieved during propagation, converged: 7, round: 0
+    at crates/core/src/node/testing_impl.rs:7886
+
+  2026-12-28T21:56:02.485799Z  INFO freenet::node::testing_impl: Direct simulation completed successfully
+    at crates/core/src/node/testing_impl.rs:7951
+
+  2026-12-28T21:56:02.615233Z  INFO freenet::node::testing_impl: Simulation fault injection totals, network: diagnostic-100, counters_since: "the last injector install (with_fault_injection or clear_fault_injection), which reset them", injector_installs: 2, datagrams_seen: 116133, dropped_crash: 0, dropped_partition: 0, dropped_loss: 0, dropped_quic_datagram: 0, dropped_node_loss: 0, delayed_by_latency: 116133, mean_latency_ms: 30
+    at crates/core/src/node/testing_impl.rs:8341
+
